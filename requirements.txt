@@ -1,0 +1,17 @@
+discord.py
+pymongo
+python-dotenv
+telethon
+async
+requests
+pillow
+uuid
+aiohttp
+await
+playwright
+motor
+google
+build
+google-api-python-client
+google-auth google-auth-oauthlib google-auth-httplib2
+watchdog
